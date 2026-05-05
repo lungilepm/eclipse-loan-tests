@@ -1,0 +1,12 @@
+{
+  "headerName": "Authorization",
+  "headerValue": "Bearer eyJraWQiOiIxIiwiYWxnIjoiUFMyNTYifQ.eyJzdWIiOiJsdW5naWxlbSIsInNyYyI6IkF1dGgtUCIsImNoIjoiV0QrNlR4UlJaMSIsInJvbGVzIjoiSU5TVElUVVRJT05fQURNSU5fU1RCIiwic2VzcyI6IkZwd0ZLdk1OeVlwWnZQTzQ3MExTNjh6QjlVampRdTA3IiwiaXAiOiIxMDIuMjIyLjE1LjQiLCJpc3MiOiJodHRwOi8vZWNsaXBzZS1qYXZhLXNhbmRib3gudWtoZXNoZS5yb2NrcyIsImNrcyI6Ik4iLCJsb2NhbGUiOiJ1bmQiLCJ1aWQiOjg1NDY0NjI3LCJwb3MiOltdLCJleHAiOjE3Nzc5Mjk4MTksImlhdCI6MTc3NzkyODkxOX0.XXJvbp8npeTzWOXjAMjXwqSdLWMdK7SVZ5QnL22ZGybGTo2o6jh7qib73F2jfDZ3Q26gyxlsi9ccOaxv1M-eiU497aksNSf1V93TFJpkMWwIzT3TL6_ksiuIjFk77KzW1yis1LG2qaYUGFf7FKhJ98mSkkMgWUnOO4wXdut8SKKk2cxkYA8ZfIIx_zAy0WQBYD_kpqSWxHRFaM-QHtJcjO4lhthNxfx4N9GhsBBYDtFraUuxb_l8pDw9nQ5xjr-3PRJo4nzwrDr8cheTiNniqeSUpwnjELDdAS0P1VtFiMebAT3VspQlXdTLpwA_Lz-ZHEbaqcnM1617X9vEatOEuA",
+  "sessionId": "FpwFKvMNyYpZvPO470LS68zB9UjjQu07",
+  "expires": "2026-05-04T21:23:39.077Z",
+  "roles": [
+    "INSTITUTION_ADMIN_STB"
+  ],
+  "csrfHeaderName": "renew-csrf",
+  "csrfToken": "bgaga8XRw542vt8VIi4M15J07uy6Bl7s",
+  "expiresEpochSecs": 1777929819
+}
